@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T21:51:47Z",
+  "generated_at": "2026-12-04T21:25:31Z",
   "schedules": {
     "sanleandro-farrelly": {
       "last_verified": "2026-06-11",
@@ -475,9 +475,9 @@
       ]
     },
     "berkeley-king": {
-      "last_verified": "2026-11-20",
+      "last_verified": "2026-12-04",
       "status": "ok",
-      "season_note": "Fall/Winter schedule (Oct 12-Jan 1) is current. Spring schedule (Mar 2-Jun 7) listed but not active until March 2027.",
+      "season_note": "Fall/Winter schedule (Oct 12 - Jan 1) currently active. Spring schedule (March 2 - June 7) also available. Pool closed for city holidays on March 30, May 18, May 25; and June 6-7 for Pre-Summer Staff Training.",
       "sessions": [
         {
           "day": "monday",
@@ -496,6 +496,13 @@
         {
           "day": "monday",
           "start": "06:00",
+          "end": "07:30",
+          "label": "Berkeley Aquatic Masters",
+          "category": "other"
+        },
+        {
+          "day": "monday",
+          "start": "06:00",
           "end": "12:30",
           "label": "Independent Exercise",
           "category": "other"
@@ -522,13 +529,6 @@
           "category": "rec"
         },
         {
-          "day": "monday",
-          "start": "06:00",
-          "end": "07:30",
-          "label": "Berkeley Aquatic Masters",
-          "category": "other"
-        },
-        {
           "day": "tuesday",
           "start": "07:30",
           "end": "12:30",
@@ -541,6 +541,13 @@
           "end": "20:00",
           "label": "Lap Swim",
           "category": "lap"
+        },
+        {
+          "day": "tuesday",
+          "start": "06:30",
+          "end": "08:00",
+          "label": "Berkeley Aquatic Masters",
+          "category": "other"
         },
         {
           "day": "tuesday",
@@ -594,6 +601,13 @@
         {
           "day": "wednesday",
           "start": "06:00",
+          "end": "07:30",
+          "label": "Berkeley Aquatic Masters",
+          "category": "other"
+        },
+        {
+          "day": "wednesday",
+          "start": "06:00",
           "end": "12:30",
           "label": "Independent Exercise",
           "category": "other"
@@ -621,9 +635,9 @@
         },
         {
           "day": "wednesday",
-          "start": "06:00",
-          "end": "07:30",
-          "label": "Berkeley Aquatic Masters",
+          "start": "16:00",
+          "end": "18:00",
+          "label": "Berkeley Barracudas",
           "category": "other"
         },
         {
@@ -639,6 +653,13 @@
           "end": "20:00",
           "label": "Lap Swim",
           "category": "lap"
+        },
+        {
+          "day": "thursday",
+          "start": "06:30",
+          "end": "08:00",
+          "label": "Berkeley Aquatic Masters",
+          "category": "other"
         },
         {
           "day": "thursday",
@@ -676,6 +697,13 @@
           "category": "other"
         },
         {
+          "day": "thursday",
+          "start": "10:00",
+          "end": "12:00",
+          "label": "Swim Lessons",
+          "category": "other"
+        },
+        {
           "day": "friday",
           "start": "07:30",
           "end": "12:30",
@@ -688,6 +716,13 @@
           "end": "20:00",
           "label": "Lap Swim",
           "category": "lap"
+        },
+        {
+          "day": "friday",
+          "start": "06:00",
+          "end": "07:30",
+          "label": "Berkeley Aquatic Masters",
+          "category": "other"
         },
         {
           "day": "friday",
@@ -716,13 +751,6 @@
           "end": "20:00",
           "label": "Family Swim",
           "category": "rec"
-        },
-        {
-          "day": "friday",
-          "start": "06:00",
-          "end": "07:30",
-          "label": "Berkeley Aquatic Masters",
-          "category": "other"
         },
         {
           "day": "friday",
@@ -734,6 +762,13 @@
         {
           "day": "saturday",
           "start": "08:00",
+          "end": "12:00",
+          "label": "Lap Swim",
+          "category": "lap"
+        },
+        {
+          "day": "saturday",
+          "start": "11:00",
           "end": "12:00",
           "label": "Lap Swim",
           "category": "lap"
@@ -769,16 +804,16 @@
         {
           "day": "sunday",
           "start": "11:00",
-          "end": "12:00",
+          "end": "13:30",
           "label": "Lap Swim",
           "category": "lap"
         },
         {
           "day": "sunday",
-          "start": "12:00",
-          "end": "13:30",
-          "label": "Lap Swim",
-          "category": "lap"
+          "start": "09:30",
+          "end": "11:00",
+          "label": "Berkeley Aquatic Masters",
+          "category": "other"
         },
         {
           "day": "sunday",
@@ -790,9 +825,9 @@
         {
           "day": "sunday",
           "start": "09:30",
-          "end": "11:00",
-          "label": "Berkeley Aquatic Masters",
-          "category": "other"
+          "end": "13:30",
+          "label": "Family Swim",
+          "category": "rec"
         }
       ]
     },
